@@ -73,7 +73,7 @@ Use this terminal helper for the commands below on the managed droplet. It loads
 
 ```bash
 isl() {
-  uv run --no-project --no-sync --no-python-downloads --python "$ISL_PYTHON" \
+  uv run --no-project --no-python-downloads --python "$ISL_PYTHON" \
     --env-file .env "$ISL_PYTHON" -m isl_slt "$@"
 }
 isl env-check --config configs/amd_fp32.yaml
@@ -84,7 +84,7 @@ For every later `uv run --no-sync python -m isl_slt ...` example, use `isl ...`
 on this managed host. Acquisition similarly uses the existing interpreter:
 
 ```bash
-uv run --no-project --no-sync --no-python-downloads --python "$ISL_PYTHON" \
+uv run --no-project --no-python-downloads --python "$ISL_PYTHON" \
   --env-file .env "$ISL_PYTHON" scripts/fetch_isign.py --help
 ```
 
@@ -131,7 +131,7 @@ for pilot in amd_fp32_pilot amd_bf16_pilot; do
   run="runs/${pilot//_/-}"
   isl evaluate --config "configs/$pilot.yaml" --checkpoint "$run/checkpoints/last.pt" \
     --partition validation --output "$run/comparison-validation"
-  uv run --no-project --no-sync --no-python-downloads --python "$ISL_PYTHON" \
+  uv run --no-project --no-python-downloads --python "$ISL_PYTHON" \
     --env-file .env "$ISL_PYTHON" scripts/summarize_run.py "$run" --output "$run/throughput.json"
 done
 ```
@@ -153,7 +153,7 @@ Launch Jupyter through the same environment loader so the managed kernel inherit
 `.env` without displaying it:
 
 ```bash
-uv run --no-project --no-sync --no-python-downloads --python "$ISL_PYTHON" \
+uv run --no-project --no-python-downloads --python "$ISL_PYTHON" \
   --env-file .env "$ISL_PYTHON" -m jupyter lab notebooks/run_pipeline.ipynb
 ```
 

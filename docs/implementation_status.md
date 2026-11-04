@@ -6,7 +6,13 @@ experiments. See the [runbook](runbook.md) for setup and execution.
 
 ## Local verification
 
-CPU regression and integration results will be recorded after this change is tested.
+**95 CPU tests passed**, including the slow synthetic CLI integration chain,
+using Python 3.12.3, PyTorch 2.11.0+cpu and torchvision 0.26.0+cpu. The locked
+`uv sync --locked --extra cpu --extra dev` installation succeeded. Tests use local
+synthetic models/data and local HTTP servers; they download no model weights.
+
+Reproduce with `uv sync --locked --extra cpu --extra dev`, then
+`uv run --no-sync pytest`.
 The committed lock is for project-owned environments; managed installations retain
 the host torch build and record their actual inventory separately.
 
