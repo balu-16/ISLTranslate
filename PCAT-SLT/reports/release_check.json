@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0",
+  "archive_integrity": "passed",
+  "file_hashes_verified": 91,
+  "extracted_tests": "111 passed, 1 skipped (MPS unavailable)",
+  "extracted_lint": "passed",
+  "wheel_build": "passed",
+  "network_mode": "HF_HUB_OFFLINE=1 during extracted verification",
+  "note": "Initial extracted-release checks describe the original v0.3 archive. Later training-guide/catalog/notebook addenda have separately recorded checks. Model/trainer implementation unchanged; packaging additionally excludes notebook caches.",
+  "training_guide_addendum": {
+    "checked_date": "2026-11-14",
+    "guide": "TRAINING_AND_DATASETS.md",
+    "configs": [
+      "configs/kaggle_pose.yaml",
+      "configs/kaggle_visual.yaml"
+    ],
+    "checks": "reports/training_guide_checks.json",
+    "current_source_tests": "111 passed, 1 skipped (MPS unavailable)",
+    "current_lint": "passed"
+  },
+  "dataset_catalog_notebook_addendum": {
+    "date": "2026-11-14",
+    "catalog": "TRAINING_AND_DATASETS.md",
+    "walkthrough": "docs/KAGGLE_RUNBOOK.md",
+    "notebook": "notebooks/Kaggle_PCAT_SLT.ipynb",
+    "checks": "reports/kaggle_notebook_checks.json",
+    "lint": "passed",
+    "cuda_tested": false,
+    "real_corpus_trained": false
+  },
+  "documentation_consolidation": {
+    "dataset_catalog": "TRAINING_AND_DATASETS.md",
+    "data_format_and_import": "docs/DATA.md",
+    "kaggle_procedure": "docs/KAGGLE_RUNBOOK.md",
+    "audit_response": "docs/history/AUDIT_RESPONSE.md",
+    "notebook_code_unchanged": true,
+    "local_links_checked": 36,
+    "notebook_python_syntax": "passed",
+    "notebook_code_hash_unchanged": true
+  }
+}
